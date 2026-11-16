@@ -25,10 +25,10 @@
 #
 ######################################################################
 #
-2|apnic|20261109|89673|19830613|20261107|+1000
-apnic|*|asn|*|13994|summary
-apnic|*|ipv4|*|58367|summary
-apnic|*|ipv6|*|17312|summary
+2|apnic|20261116|89740|19830613|20261115|+1000
+apnic|*|asn|*|14013|summary
+apnic|*|ipv4|*|58394|summary
+apnic|*|ipv6|*|17333|summary
 apnic|JP|asn|173|1|20020801|allocated
 apnic|NZ|asn|681|1|20020801|allocated
 apnic|SG|asn|963|1|20220622|allocated
@@ -4751,6 +4751,7 @@ apnic|TH|asn|132086|1|20111123|allocated
 apnic|AU|asn|132087|1|20240801|allocated
 apnic|MO|asn|132088|1|20180518|allocated
 apnic|IN|asn|132089|1|20160727|allocated
+apnic|IN|asn|132090|1|20261113|allocated
 apnic|IN|asn|132091|1|20111130|allocated
 apnic|BD|asn|132092|1|20160728|allocated
 apnic|AU|asn|132093|1|20181012|allocated
@@ -4902,6 +4903,7 @@ apnic|NZ|asn|132255|1|20120501|allocated
 apnic|AU|asn|132256|1|20160812|allocated
 apnic|AU|asn|132257|1|20120501|allocated
 apnic|AU|asn|132258|1|20120504|allocated
+apnic|ID|asn|132259|1|20261111|allocated
 apnic|SB|asn|132260|1|20120509|allocated
 apnic|AU|asn|132261|1|20120509|allocated
 apnic|AU|asn|132262|1|20120509|allocated
@@ -5078,6 +5080,7 @@ apnic|IN|asn|132440|1|20121008|allocated
 apnic|IN|asn|132441|1|20121008|allocated
 apnic|BD|asn|132442|1|20201122|allocated
 apnic|BD|asn|132443|1|20160824|allocated
+apnic|ID|asn|132444|1|20261109|allocated
 apnic|IN|asn|132445|1|20121009|allocated
 apnic|CN|asn|132446|1|20121011|allocated
 apnic|LK|asn|132447|1|20121015|allocated
@@ -9878,6 +9881,7 @@ apnic|BD|asn|140705|1|20200608|allocated
 apnic|TH|asn|140706|1|20220318|allocated
 apnic|CN|asn|140707|1|20200608|allocated
 apnic|PH|asn|140708|1|20200608|allocated
+apnic|NP|asn|140709|1|20261111|allocated
 apnic|MY|asn|140710|1|20200608|allocated
 apnic|BD|asn|140711|1|20200609|allocated
 apnic|BD|asn|140712|1|20200610|allocated
@@ -11402,7 +11406,6 @@ apnic|BD|asn|149983|1|20220621|allocated
 apnic|PK|asn|149984|1|20220624|allocated
 apnic|BD|asn|149985|1|20220624|allocated
 apnic|PK|asn|149986|1|20220624|allocated
-apnic|BD|asn|149987|1|20220624|allocated
 apnic|BD|asn|149988|1|20220626|allocated
 apnic|AU|asn|149989|1|20220628|allocated
 apnic|BD|asn|149990|1|20220628|allocated
@@ -11992,6 +11995,7 @@ apnic|NZ|asn|151607|1|20230711|allocated
 apnic|BD|asn|151608|1|20230711|allocated
 apnic|SG|asn|151609|1|20230712|allocated
 apnic|SG|asn|151610|1|20230712|allocated
+apnic|SG|asn|151611|1|20230712|allocated
 apnic|NZ|asn|151612|1|20230712|allocated
 apnic|CN|asn|151613|1|20230712|allocated
 apnic|BD|asn|151614|1|20230712|allocated
@@ -13427,6 +13431,7 @@ apnic|PH|asn|154335|1|20251031|allocated
 apnic|ID|asn|154336|2|20251103|allocated
 apnic|BD|asn|154338|1|20251103|allocated
 apnic|VN|asn|154339|1|20251104|allocated
+apnic|AU|asn|154340|1|20261111|allocated
 apnic|AU|asn|154341|1|20251104|allocated
 apnic|NP|asn|154342|1|20251104|allocated
 apnic|SG|asn|154343|1|20251104|allocated
@@ -14021,6 +14026,20 @@ apnic|ID|asn|155083|3|20261105|allocated
 apnic|ID|asn|155086|1|20261106|allocated
 apnic|IN|asn|155087|1|20261106|allocated
 apnic|ID|asn|155088|1|20261106|allocated
+apnic|ID|asn|155089|4|20261109|allocated
+apnic|PH|asn|155093|1|20261109|allocated
+apnic|ID|asn|155094|2|20261109|allocated
+apnic|IN|asn|155096|1|20261109|allocated
+apnic|BD|asn|155097|1|20261110|allocated
+apnic|PH|asn|155098|1|20261110|allocated
+apnic|ID|asn|155099|2|20261110|allocated
+apnic|IN|asn|155101|1|20261110|allocated
+apnic|CN|asn|155102|1|20261110|allocated
+apnic|CN|asn|155103|1|20261112|allocated
+apnic|BD|asn|155104|1|20261112|allocated
+apnic|ID|asn|155105|1|20261112|allocated
+apnic|IN|asn|155106|1|20261112|allocated
+apnic|ID|asn|155107|2|20261112|allocated
 apnic|HK|asn|199073|1|20230329|allocated
 apnic|KR|asn|202348|1|20221012|allocated
 apnic|AU|ipv4|1.0.0.0|256|20110811|assigned
@@ -19078,7 +19097,6 @@ apnic|CN|ipv4|45.127.8.0|1024|20150911|allocated
 apnic|CN|ipv4|45.127.12.0|1024|20150911|allocated
 apnic|IN|ipv4|45.127.16.0|2048|20150911|allocated
 apnic|IN|ipv4|45.127.24.0|1024|20150911|allocated
-apnic|JP|ipv4|45.127.28.0|1024|20150914|allocated
 apnic|SG|ipv4|45.127.32.0|1024|20150914|assigned
 apnic|HK|ipv4|45.127.36.0|1024|20150914|allocated
 apnic|IN|ipv4|45.127.40.0|1024|20150914|allocated
@@ -22987,7 +23005,6 @@ apnic|BD|ipv4|103.10.194.0|512|20220922|allocated
 apnic|HK|ipv4|103.10.196.0|256|20110729|allocated
 apnic|HK|ipv4|103.10.197.0|256|20110729|allocated
 apnic|HK|ipv4|103.10.198.0|256|20110729|allocated
-apnic|HK|ipv4|103.10.199.0|256|20110729|assigned
 apnic|PH|ipv4|103.10.200.0|1024|20110801|allocated
 apnic|TW|ipv4|103.10.204.0|1024|20110801|allocated
 apnic|IN|ipv4|103.10.208.0|1024|20110801|allocated
@@ -33450,7 +33467,7 @@ apnic|AU|ipv4|103.138.224.0|256|20190508|assigned
 apnic|BD|ipv4|103.138.226.0|512|20190508|allocated
 apnic|KR|ipv4|103.138.228.0|512|20190508|allocated
 apnic|ID|ipv4|103.138.230.0|256|20190508|assigned
-apnic|AU|ipv4|103.138.231.0|256|20190508|assigned
+apnic|AU|ipv4|103.138.231.0|256|20190508|allocated
 apnic|IN|ipv4|103.138.232.0|512|20190508|assigned
 apnic|IN|ipv4|103.138.234.0|512|20190508|assigned
 apnic|IN|ipv4|103.138.236.0|512|20190508|assigned
@@ -40192,7 +40209,6 @@ apnic|VN|ipv4|103.190.36.0|512|20220624|assigned
 apnic|VN|ipv4|103.190.38.0|512|20220624|allocated
 apnic|NP|ipv4|103.190.40.0|512|20220626|allocated
 apnic|BD|ipv4|103.190.42.0|512|20220627|allocated
-apnic|BD|ipv4|103.190.44.0|512|20220627|allocated
 apnic|ID|ipv4|103.190.46.0|512|20220627|allocated
 apnic|ID|ipv4|103.190.48.0|512|20220627|allocated
 apnic|ID|ipv4|103.190.50.0|512|20220627|allocated
@@ -43807,6 +43823,7 @@ apnic|IN|ipv4|103.237.84.0|256|20230711|assigned
 apnic|VN|ipv4|103.237.86.0|512|20230712|allocated
 apnic|CN|ipv4|103.237.88.0|1024|20140714|allocated
 apnic|CN|ipv4|103.237.92.0|512|20230713|assigned
+apnic|SG|ipv4|103.237.94.0|512|20230713|allocated
 apnic|VN|ipv4|103.237.96.0|1024|20140714|allocated
 apnic|MO|ipv4|103.237.100.0|1024|20140714|allocated
 apnic|US|ipv4|103.237.104.0|1024|20140714|allocated
@@ -47188,7 +47205,11 @@ apnic|CN|ipv4|115.181.0.0|65536|20080904|allocated
 apnic|CN|ipv4|115.182.0.0|65536|20080904|allocated
 apnic|CN|ipv4|115.183.0.0|65536|20080904|allocated
 apnic|IN|ipv4|115.184.0.0|131072|20080908|allocated
-apnic|PK|ipv4|115.186.0.0|16384|20080909|allocated
+apnic|PK|ipv4|115.186.0.0|512|20080909|allocated
+apnic|PK|ipv4|115.186.4.0|1024|20080909|allocated
+apnic|PK|ipv4|115.186.8.0|2048|20080909|allocated
+apnic|PK|ipv4|115.186.16.0|4096|20080909|allocated
+apnic|PK|ipv4|115.186.32.0|8192|20080909|allocated
 apnic|PK|ipv4|115.186.64.0|2048|20080909|allocated
 apnic|PK|ipv4|115.186.72.0|2048|20080909|allocated
 apnic|ID|ipv4|115.186.80.0|1024|20080909|allocated
@@ -50938,6 +50959,20 @@ apnic|JP|ipv4|141.178.0.0|65536|19910226|allocated
 apnic|MY|ipv4|141.193.40.0|1024|19900727|assigned
 apnic|HK|ipv4|141.193.152.0|2048|19900727|allocated
 apnic|KR|ipv4|141.223.0.0|65536|19900803|allocated
+apnic|IN|ipv4|141.229.0.0|512|20261109|allocated
+apnic|ID|ipv4|141.229.2.0|512|20261109|allocated
+apnic|ID|ipv4|141.229.4.0|512|20261109|allocated
+apnic|PH|ipv4|141.229.6.0|512|20261110|allocated
+apnic|ID|ipv4|141.229.8.0|512|20261110|allocated
+apnic|IN|ipv4|141.229.10.0|512|20261110|assigned
+apnic|IN|ipv4|141.229.12.0|512|20261110|assigned
+apnic|CN|ipv4|141.229.14.0|512|20261110|allocated
+apnic|BD|ipv4|141.229.16.0|512|20261111|allocated
+apnic|NP|ipv4|141.229.18.0|512|20261111|assigned
+apnic|CN|ipv4|141.229.20.0|512|20261112|allocated
+apnic|BD|ipv4|141.229.22.0|512|20261112|allocated
+apnic|ID|ipv4|141.229.24.0|512|20261112|allocated
+apnic|IN|ipv4|141.229.26.0|512|20261115|assigned
 apnic|AU|ipv4|141.243.0.0|65536|20100917|allocated
 apnic|SG|ipv4|142.70.0.0|65536|19900326|allocated
 apnic|SG|ipv4|142.79.192.0|8192|20190730|allocated
@@ -64030,6 +64065,7 @@ apnic|CN|ipv4|203.14.194.0|512|20110414|allocated
 apnic|ID|ipv4|203.14.196.0|256|20261106|assigned
 apnic|AU|ipv4|203.14.197.0|256|19950428|assigned
 apnic|AU|ipv4|203.14.199.0|256|19950428|assigned
+apnic|ID|ipv4|203.14.200.0|256|20261109|assigned
 apnic|AU|ipv4|203.14.201.0|256|19950428|allocated
 apnic|AU|ipv4|203.14.203.0|256|19950428|assigned
 apnic|AU|ipv4|203.14.204.0|1024|19950428|assigned
@@ -64045,6 +64081,7 @@ apnic|AU|ipv4|203.14.230.0|256|19950512|assigned
 apnic|CN|ipv4|203.14.231.0|256|20110414|allocated
 apnic|AU|ipv4|203.14.232.0|2048|19950510|allocated
 apnic|AU|ipv4|203.14.240.0|1024|19950510|assigned
+apnic|ID|ipv4|203.14.244.0|256|20261109|assigned
 apnic|AU|ipv4|203.14.245.0|256|19950512|assigned
 apnic|CN|ipv4|203.14.246.0|256|20110414|allocated
 apnic|CN|ipv4|203.15.0.0|4096|20110412|allocated
@@ -64077,6 +64114,7 @@ apnic|CN|ipv4|203.15.112.0|2048|20110414|allocated
 apnic|AU|ipv4|203.15.120.0|512|19950513|allocated
 apnic|AU|ipv4|203.15.122.0|256|19950514|assigned
 apnic|AU|ipv4|203.15.124.0|1024|19950515|assigned
+apnic|ID|ipv4|203.15.128.0|256|20261109|assigned
 apnic|AU|ipv4|203.15.129.0|256|19950515|assigned
 apnic|CN|ipv4|203.15.130.0|512|20110414|allocated
 apnic|AU|ipv4|203.15.134.0|512|19950515|assigned
@@ -64127,6 +64165,7 @@ apnic|CN|ipv4|203.16.50.0|512|20110414|allocated
 apnic|AU|ipv4|203.16.56.0|512|19950605|assigned
 apnic|CN|ipv4|203.16.58.0|256|20110414|allocated
 apnic|AU|ipv4|203.16.60.0|512|20070607|assigned
+apnic|PH|ipv4|203.16.62.0|256|20261109|allocated
 apnic|CN|ipv4|203.16.63.0|256|20160609|allocated
 apnic|AU|ipv4|203.16.64.0|16384|19950605|allocated
 apnic|AU|ipv4|203.16.128.0|1024|19950606|assigned
@@ -64183,6 +64222,7 @@ apnic|AU|ipv4|203.17.29.0|256|19950710|assigned
 apnic|IN|ipv4|203.17.31.0|256|20110316|assigned
 apnic|AU|ipv4|203.17.32.0|1024|19950710|assigned
 apnic|AU|ipv4|203.17.36.0|256|19950710|assigned
+apnic|ID|ipv4|203.17.38.0|256|20261110|assigned
 apnic|CN|ipv4|203.17.39.0|256|20110414|allocated
 apnic|AU|ipv4|203.17.40.0|2048|19950710|allocated
 apnic|JP|ipv4|203.17.52.0|256|19950711|assigned
@@ -64292,6 +64332,7 @@ apnic|AU|ipv4|203.18.76.0|512|19950804|assigned
 apnic|AU|ipv4|203.18.78.0|256|19950804|assigned
 apnic|AU|ipv4|203.18.79.0|256|19950804|assigned
 apnic|CN|ipv4|203.18.80.0|512|20110414|allocated
+apnic|ID|ipv4|203.18.86.0|256|20261111|assigned
 apnic|CN|ipv4|203.18.87.0|256|20110414|allocated
 apnic|AU|ipv4|203.18.88.0|1024|19950807|assigned
 apnic|AU|ipv4|203.18.94.0|256|19950807|assigned
@@ -64310,6 +64351,7 @@ apnic|CN|ipv4|203.18.132.0|512|20110414|allocated
 apnic|IN|ipv4|203.18.137.0|256|20090501|assigned
 apnic|CN|ipv4|203.18.144.0|256|20110414|allocated
 apnic|AU|ipv4|203.18.146.0|512|20090219|assigned
+apnic|ID|ipv4|203.18.149.0|256|20261112|assigned
 apnic|HK|ipv4|203.18.151.0|256|20090219|assigned
 apnic|CN|ipv4|203.18.153.0|256|20110414|allocated
 apnic|AU|ipv4|203.18.154.0|256|19950815|assigned
@@ -64480,6 +64522,7 @@ apnic|PH|ipv4|203.20.116.0|256|19951010|assigned
 apnic|CN|ipv4|203.20.117.0|256|20110414|allocated
 apnic|CN|ipv4|203.20.118.0|512|20110414|allocated
 apnic|CN|ipv4|203.20.122.0|256|20110414|allocated
+apnic|AU|ipv4|203.20.124.0|256|20261112|assigned
 apnic|AU|ipv4|203.20.125.0|256|20100706|assigned
 apnic|CN|ipv4|203.20.126.0|512|20110414|allocated
 apnic|AU|ipv4|203.20.128.0|1024|19951010|assigned
@@ -64553,6 +64596,7 @@ apnic|AU|ipv4|203.21.128.0|512|19951102|assigned
 apnic|AU|ipv4|203.21.130.0|512|19951102|assigned
 apnic|AU|ipv4|203.21.134.0|256|19951102|assigned
 apnic|CN|ipv4|203.21.136.0|512|20110414|allocated
+apnic|ID|ipv4|203.21.139.0|256|20261112|assigned
 apnic|SG|ipv4|203.21.140.0|1024|19951103|allocated
 apnic|CN|ipv4|203.21.145.0|256|20110414|allocated
 apnic|AU|ipv4|203.21.150.0|512|19951109|assigned
@@ -64768,6 +64812,7 @@ apnic|AU|ipv4|203.24.32.0|512|20100521|assigned
 apnic|AU|ipv4|203.24.35.0|256|19960220|assigned
 apnic|IN|ipv4|203.24.38.0|256|20250829|allocated
 apnic|AU|ipv4|203.24.40.0|256|19960220|assigned
+apnic|BD|ipv4|203.24.42.0|256|20261115|allocated
 apnic|CN|ipv4|203.24.43.0|256|20110414|allocated
 apnic|AU|ipv4|203.24.48.0|256|19960220|assigned
 apnic|AU|ipv4|203.24.49.0|256|19960220|assigned
@@ -66207,6 +66252,8 @@ apnic|AU|ipv4|203.62.232.0|512|19970221|assigned
 apnic|CN|ipv4|203.62.234.0|256|20110414|allocated
 apnic|AU|ipv4|203.62.235.0|256|19970224|assigned
 apnic|AU|ipv4|203.62.236.0|1024|19970221|assigned
+apnic|ID|ipv4|203.62.240.0|512|20261109|allocated
+apnic|ID|ipv4|203.62.242.0|512|20261109|allocated
 apnic|BD|ipv4|203.62.244.0|512|20240402|allocated
 apnic|CN|ipv4|203.62.246.0|256|20110414|allocated
 apnic|AU|ipv4|203.62.248.0|2048|19940830|allocated
@@ -71195,7 +71242,6 @@ apnic|KR|ipv4|218.209.0.0|65536|20050714|allocated
 apnic|TW|ipv4|218.210.0.0|131072|20050707|allocated
 apnic|SG|ipv4|218.212.0.0|65536|20030417|allocated
 apnic|HK|ipv4|218.213.0.0|65536|20030702|allocated
-apnic|AU|ipv4|218.214.0.0|65536|20030619|allocated
 apnic|AU|ipv4|218.215.0.0|65536|20050121|allocated
 apnic|JP|ipv4|218.216.0.0|524288|20011115|allocated
 apnic|JP|ipv4|218.224.0.0|524288|20011115|allocated
@@ -73986,7 +74032,6 @@ apnic|VN|ipv6|2001:df0:e3c0::|48|20220624|assigned
 apnic|IN|ipv6|2001:df0:e400::|48|20141013|assigned
 apnic|NP|ipv6|2001:df0:e440::|48|20220626|assigned
 apnic|AU|ipv6|2001:df0:e480::|47|20190711|assigned
-apnic|BD|ipv6|2001:df0:e4c0::|48|20220627|assigned
 apnic|KR|ipv6|2001:df0:e540::|48|20220628|assigned
 apnic|BD|ipv6|2001:df0:e5c0::|48|20220629|assigned
 apnic|SG|ipv6|2001:df0:e600::|48|20160226|assigned
@@ -78616,7 +78661,6 @@ apnic|VN|ipv6|2001:df5:dbc0::|48|20250714|assigned
 apnic|IN|ipv6|2001:df5:dc40::|48|20250714|assigned
 apnic|NP|ipv6|2001:df5:dc80::|48|20210122|assigned
 apnic|ID|ipv6|2001:df5:dcc0::|48|20250715|assigned
-apnic|AU|ipv6|2001:df5:dd00::|48|20180718|assigned
 apnic|ID|ipv6|2001:df5:dd40::|48|20250715|assigned
 apnic|ID|ipv6|2001:df5:ddc0::|48|20250716|assigned
 apnic|IN|ipv6|2001:df5:de00::|48|20161020|assigned
@@ -80517,24 +80561,43 @@ apnic|ID|ipv6|2001:df7:d1c0::|48|20261106|assigned
 apnic|IN|ipv6|2001:df7:d200::|48|20170112|assigned
 apnic|BD|ipv6|2001:df7:d240::|48|20261106|assigned
 apnic|TH|ipv6|2001:df7:d280::|48|20211018|assigned
+apnic|ID|ipv6|2001:df7:d2c0::|48|20261109|assigned
 apnic|AU|ipv6|2001:df7:d300::|48|20190218|assigned
+apnic|ID|ipv6|2001:df7:d340::|48|20261109|assigned
 apnic|PK|ipv6|2001:df7:d380::|48|20211018|assigned
+apnic|ID|ipv6|2001:df7:d3c0::|48|20261109|assigned
 apnic|AU|ipv6|2001:df7:d400::|48|20151207|assigned
+apnic|ID|ipv6|2001:df7:d440::|48|20261109|assigned
 apnic|PK|ipv6|2001:df7:d480::|48|20211018|assigned
+apnic|ID|ipv6|2001:df7:d4c0::|48|20261109|assigned
 apnic|AU|ipv6|2001:df7:d500::|48|20190219|assigned
 apnic|AU|ipv6|2001:df7:d501::|48|20260109|assigned
+apnic|ID|ipv6|2001:df7:d540::|48|20261109|assigned
 apnic|VN|ipv6|2001:df7:d580::|48|20211019|assigned
+apnic|ID|ipv6|2001:df7:d5c0::|48|20261109|assigned
 apnic|AU|ipv6|2001:df7:d600::|48|20170113|assigned
+apnic|IN|ipv6|2001:df7:d640::|48|20261109|assigned
+apnic|ID|ipv6|2001:df7:d6c0::|48|20261110|assigned
 apnic|ID|ipv6|2001:df7:d700::|48|20190219|assigned
+apnic|ID|ipv6|2001:df7:d740::|48|20261110|assigned
 apnic|BD|ipv6|2001:df7:d780::|48|20211020|assigned
+apnic|IN|ipv6|2001:df7:d7c0::|48|20261110|assigned
 apnic|AU|ipv6|2001:df7:d800::|48|20140804|assigned
+apnic|BD|ipv6|2001:df7:d840::|48|20261111|assigned
 apnic|IN|ipv6|2001:df7:d880::|48|20211020|assigned
+apnic|AU|ipv6|2001:df7:d8c0::|47|20261111|assigned
 apnic|ID|ipv6|2001:df7:d900::|48|20190219|assigned
+apnic|CN|ipv6|2001:df7:d940::|48|20261112|assigned
 apnic|AU|ipv6|2001:df7:d980::|48|20211020|assigned
+apnic|ID|ipv6|2001:df7:d9c0::|48|20261112|assigned
 apnic|ID|ipv6|2001:df7:da00::|48|20170113|assigned
+apnic|ID|ipv6|2001:df7:da40::|48|20261112|assigned
 apnic|AU|ipv6|2001:df7:da80::|48|20211021|assigned
+apnic|AU|ipv6|2001:df7:dac0::|48|20261112|assigned
 apnic|BD|ipv6|2001:df7:db00::|48|20190219|assigned
+apnic|ID|ipv6|2001:df7:db40::|48|20261112|assigned
 apnic|BD|ipv6|2001:df7:db80::|48|20211021|assigned
+apnic|IN|ipv6|2001:df7:dbc0::|48|20261113|assigned
 apnic|HK|ipv6|2001:df7:dc80::|48|20211022|assigned
 apnic|IN|ipv6|2001:df7:dd00::|48|20190220|assigned
 apnic|IN|ipv6|2001:df7:dd80::|48|20211022|assigned
@@ -80714,6 +80777,7 @@ apnic|TW|ipv6|2001:4580::|26|20051212|allocated
 apnic|AU|ipv6|2001:8000::|20|20041202|allocated
 apnic|SG|ipv6|2001:9400::|40|20221117|assigned
 apnic|AU|ipv6|2001:9600::|32|20250321|allocated
+apnic|NP|ipv6|2001:9700::|40|20261111|assigned
 apnic|JP|ipv6|2001:a000::|21|20041201|allocated
 apnic|TW|ipv6|2001:b000::|21|20060315|allocated
 apnic|KR|ipv6|2400::|20|20050601|allocated
@@ -82422,6 +82486,7 @@ apnic|VN|ipv6|2401:1760::|32|20230712|allocated
 apnic|TW|ipv6|2401:1780::|32|20140612|allocated
 apnic|SG|ipv6|2401:17a0::|32|20230713|allocated
 apnic|MY|ipv6|2401:17c0::|32|20170504|allocated
+apnic|SG|ipv6|2401:17e0::|32|20230713|allocated
 apnic|HK|ipv6|2401:1800::|32|20080512|allocated
 apnic|HK|ipv6|2401:1801::|32|20121009|allocated
 apnic|PH|ipv6|2401:1820::|32|20230713|allocated
@@ -83672,7 +83737,6 @@ apnic|CN|ipv6|2401:d920::|28|20241122|allocated
 apnic|ID|ipv6|2401:d940::|32|20171006|allocated
 apnic|VN|ipv6|2401:d960::|32|20241122|allocated
 apnic|HK|ipv6|2401:d980::|32|20141211|allocated
-apnic|AU|ipv6|2401:d9a0::|32|20241125|allocated
 apnic|HK|ipv6|2401:d9c0::|32|20171009|allocated
 apnic|IN|ipv6|2401:d9e0::|32|20241125|allocated
 apnic|CN|ipv6|2401:da00::|32|20100429|allocated
@@ -84844,7 +84908,9 @@ apnic|IN|ipv6|2402:81a0::|32|20261103|allocated
 apnic|IN|ipv6|2402:81c0::|32|20180223|allocated
 apnic|PH|ipv6|2402:81e0::|32|20261107|allocated
 apnic|NZ|ipv6|2402:8200::|32|20100519|allocated
+apnic|PH|ipv6|2402:8220::|32|20261110|allocated
 apnic|JP|ipv6|2402:8240::|32|20180226|allocated
+apnic|CN|ipv6|2402:8260::|32|20261110|allocated
 apnic|ID|ipv6|2402:82c0::|32|20180227|allocated
 apnic|CN|ipv6|2402:8300::|32|20111114|allocated
 apnic|BD|ipv6|2402:8340::|32|20180228|allocated
@@ -89657,6 +89723,7 @@ apnic|CN|ipv6|2408:8800::|21|20120531|allocated
 apnic|IN|ipv6|2409::|28|20211020|allocated
 apnic|JP|ipv6|2409:10::|28|20100924|allocated
 apnic|JP|ipv6|2409:250::|28|20100924|allocated
+apnic|AU|ipv6|2409:800::|25|20261112|allocated
 apnic|CN|ipv6|2409:1000::|20|20250404|allocated
 apnic|CN|ipv6|2409:2000::|21|20200720|allocated
 apnic|IN|ipv6|2409:4000::|22|20170322|allocated
